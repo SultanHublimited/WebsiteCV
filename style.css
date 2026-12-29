@@ -60,7 +60,7 @@ button:hover {
     text-align: left;
     z-index: 2;
     padding: 50px;
-    position: relative;
+    position: absolute;
     word-spacing: 0.3em; /* Adjust value as needed (0.1em to 0.5em typical) */
 }
 .content{
@@ -90,7 +90,7 @@ button:hover {
     font-size: 80px;
     margin: 10px 40px 30px;
     z-index: 2;
-    position: relative;
+    position: absolute;
 }
 
 .aboutme button {
@@ -98,7 +98,7 @@ button:hover {
     margin-right: auto; /* Prevents stretching */
     width: fit-content; /* Prevents full-width */
     z-index: 2;
-    position: relative;
+    position: absolute;
     
     /* Responsive adjustments */
     @media (max-width: 768px) {
