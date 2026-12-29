@@ -11,6 +11,7 @@
     background-image: url(images/Background.jpg);
     background-size: cover;
     background-position: center;
+    position: relative;
     overflow: hidden;
 }
 .logo{
@@ -57,7 +58,9 @@ button:hover {
     width: 80%;
     max-width: 800px;
     text-align: left;
+    z-index: 2;
     padding: 50px;
+    position: absolute;
     word-spacing: 0.3em; /* Adjust value as needed (0.1em to 0.5em typical) */
 }
 .content{
@@ -65,7 +68,9 @@ button:hover {
     width: 80%;
     max-width: 800px;
     text-align: left;
+    z-index: 2;
     padding: 50px;
+    position: relative;
     top: 80px; /* Moves down visually */
     /* Keep all your existing styles */
 }
@@ -84,13 +89,16 @@ button:hover {
 .aboutme h1{
     font-size: 80px;
     margin: 10px 40px 30px;
-
+    z-index: 2;
+    position: absolute;
 }
 
 .aboutme button {
     margin-left: auto; /* Responsive unit */
     margin-right: auto; /* Prevents stretching */
     width: fit-content; /* Prevents full-width */
+    z-index: 2;
+    position: absolute;
     
     /* Responsive adjustments */
     @media (max-width: 768px) {
@@ -155,7 +163,7 @@ button:hover {
     position: absolute;
     bottom: -40%;
     right: 9%;
-    z-index: 0;            /* sends the rocket behind higher layers */
+    z-index: 1;            /* sends the rocket behind higher layers */
     pointer-events: none;  /* lets clicks pass straight through to buttons */
 }
 
@@ -205,7 +213,7 @@ button:hover {
     justify-content: space-around;
     position: absolute;
     bottom: -10%;
-    z-index: 0;            /* sends the rocket behind higher layers */
+    z-index: 1;            /* sends the rocket behind higher layers */
     pointer-events: none;  /* lets clicks pass straight through to buttons */
 
 }
