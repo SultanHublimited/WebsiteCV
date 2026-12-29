@@ -58,9 +58,7 @@ button:hover {
     width: 80%;
     max-width: 800px;
     text-align: left;
-    z-index: 2;
     padding: 50px;
-    position: relative;
     word-spacing: 0.3em; /* Adjust value as needed (0.1em to 0.5em typical) */
 }
 .content{
@@ -68,9 +66,7 @@ button:hover {
     width: 80%;
     max-width: 800px;
     text-align: left;
-    z-index: 2;
     padding: 50px;
-    position: relative;
     top: 80px; /* Moves down visually */
     /* Keep all your existing styles */
 }
