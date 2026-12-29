@@ -163,7 +163,7 @@ button:hover {
     position: absolute;
     bottom: -40%;
     right: 9%;
-    z-index: -1;            /* sends the rocket behind higher layers */
+    z-index: 0;            /* sends the rocket behind higher layers */
     pointer-events: none;  /* lets clicks pass straight through to buttons */
 }
 
@@ -213,7 +213,7 @@ button:hover {
     justify-content: space-around;
     position: absolute;
     bottom: -10%;
-    z-index: -1;            /* sends the rocket behind higher layers */
+    z-index: 0;            /* sends the rocket behind higher layers */
     pointer-events: none;  /* lets clicks pass straight through to buttons */
 
 }
