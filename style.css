@@ -158,6 +158,8 @@ button:hover {
     position: absolute;
     bottom: -40%;
     right: 9%;
+    z-index: 0;            /* sends the rocket behind higher layers */
+    pointer-events: none;  /* lets clicks pass straight through to buttons */
 }
 
 @keyframes rocket{
