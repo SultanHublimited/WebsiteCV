@@ -94,7 +94,7 @@ button:hover {
 }
 
 .aboutme button {
-    margin-left: auto; /* Responsive unit */
+    margin-left: 24px; /* Responsive unit */
     margin-right: auto; /* Prevents stretching */
     width: fit-content; /* Prevents full-width */
     z-index: 2;
