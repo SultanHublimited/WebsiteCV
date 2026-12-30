@@ -60,7 +60,7 @@ button:hover {
     text-align: left;
     z-index: 2;
     padding: 50px;
-    position: absolute;
+    position: relative;
     word-spacing: 0.3em; /* Adjust value as needed (0.1em to 0.5em typical) */
 }
 .content{
